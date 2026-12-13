@@ -7,8 +7,11 @@ export const site = {
   githubUsername: "irohansh",
   email: "irohansh235@gmail.com",
   url: "https://irohansh.tech",
+  // Direct-download form of the Drive share link
+  // (https://drive.google.com/file/d/1GA-eNsyLQYNuVMSPcFL0Q547N1O3tMoV/view?usp=sharing).
+  // Drive serves this with Content-Disposition: attachment, so it downloads instead of opening the viewer.
   resume:
-    "https://drive.google.com/file/d/1JsJYI2GRPfu6eKKm40GT-9v4WTuSqEB4/view?usp=sharing",
+    "https://drive.google.com/uc?export=download&id=1GA-eNsyLQYNuVMSPcFL0Q547N1O3tMoV",
   socials: {
     github: "https://github.com/irohansh",
     linkedin: "https://www.linkedin.com/in/rohansharma89",
