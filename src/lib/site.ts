@@ -112,6 +112,9 @@ export const publications = [
       "Certified Defense against Adversarial Patches on Traffic Signs via Mask-Aware Training",
     venue: "arXiv",
     date: "Nov 23, 2026",
+    // Official arXiv wordmark, self-hosted from
+    // https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg
+    logo: "/arxiv-logo.svg",
     url: "https://arxiv.org/abs/2611.30840",
   },
 ] as const;
