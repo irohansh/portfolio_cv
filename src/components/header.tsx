@@ -22,7 +22,7 @@ export function Header() {
           />
         </Link>
         <div className="flex items-center gap-1 sm:gap-2">
-          <ul className="hidden items-center gap-1 sm:flex">
+          <ul className="hidden items-center gap-1 md:flex">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <a
@@ -34,7 +34,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <div className="mx-1 hidden h-4 w-px bg-zinc-200 sm:block dark:bg-zinc-700" />
+          <div className="mx-1 hidden h-4 w-px bg-zinc-200 md:block dark:bg-zinc-700" />
           <ThemeToggle />
         </div>
       </nav>

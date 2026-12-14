@@ -25,6 +25,7 @@ export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
+  { label: "Publications", href: "#publications" },
   { label: "Certifications", href: "#certifications" },
 ] as const;
 
@@ -102,6 +103,16 @@ export const skills = [
   {
     category: "Practices",
     items: ["System Design", "Data Structures & Algorithms"],
+  },
+] as const;
+
+export const publications = [
+  {
+    title:
+      "Certified Defense against Adversarial Patches on Traffic Signs via Mask-Aware Training",
+    venue: "arXiv",
+    date: "Nov 23, 2026",
+    url: "https://arxiv.org/abs/2611.30840",
   },
 ] as const;
 
