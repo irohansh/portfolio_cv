@@ -1,4 +1,4 @@
-import { Star } from "lucide-react";
+import { ExternalLink, Star } from "lucide-react";
 import { GithubIcon } from "@/components/icons";
 import { getLanguageColor, type Project } from "@/lib/github";
 
@@ -67,7 +67,8 @@ export function ProjectCard({ repo }: { repo: Project }) {
           <GithubIcon className="h-4 w-4" />
           View Code
         </a>
-        {/* Live Demo — re-enable once repos have a homepage URL set on GitHub.
+        {/* Shown only for repos with a homepage (set on GitHub or as an
+            override in `featuredRepos`). */}
         {repo.homepage && (
           <a
             href={repo.homepage}
@@ -76,10 +77,9 @@ export function ProjectCard({ repo }: { repo: Project }) {
             className="flex items-center gap-1.5 text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
           >
             <ExternalLink className="h-4 w-4" strokeWidth={1.75} />
-            Live Demo
+            Live
           </a>
         )}
-        (also re-add `ExternalLink` to the lucide-react import above) */}
       </div>
     </article>
   );

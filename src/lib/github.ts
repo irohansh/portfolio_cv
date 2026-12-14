@@ -50,7 +50,12 @@ export async function getProjects(): Promise<Project[]> {
     .map(([name, meta]) => {
       const repo = byName.get(name);
       return repo
-        ? { ...repo, description: meta.description, stack: meta.stack }
+        ? {
+            ...repo,
+            description: meta.description,
+            stack: meta.stack,
+            homepage: meta.homepage || repo.homepage,
+          }
         : null;
     })
     .filter((repo) => repo !== null);

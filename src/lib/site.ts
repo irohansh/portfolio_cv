@@ -8,10 +8,10 @@ export const site = {
   email: "irohansh235@gmail.com",
   url: "https://irohansh.tech",
   // Direct-download form of the Drive share link
-  // (https://drive.google.com/file/d/1GA-eNsyLQYNuVMSPcFL0Q547N1O3tMoV/view?usp=sharing).
+  // (https://drive.google.com/file/d/1K98A3oPAcSmFfgMd3eUe_WP7jBl4cHtE/view?usp=sharing).
   // Drive serves this with Content-Disposition: attachment, so it downloads instead of opening the viewer.
   resume:
-    "https://drive.google.com/uc?export=download&id=1GA-eNsyLQYNuVMSPcFL0Q547N1O3tMoV",
+    "https://drive.google.com/uc?export=download&id=1K98A3oPAcSmFfgMd3eUe_WP7jBl4cHtE",
   socials: {
     github: "https://github.com/irohansh",
     linkedin: "https://www.linkedin.com/in/rohansharma89",
@@ -138,18 +138,20 @@ export const certifications = [
 ] as const;
 
 /**
- * Repos shown in the Projects section, in this order. Descriptions and
- * stacks here override whatever is (or isn't) set on GitHub — the star
- * counts and primary language still come live from the API.
+ * Repos shown in the Projects section, in this order. Descriptions,
+ * stacks and homepages here override whatever is (or isn't) set on GitHub —
+ * the star counts and primary language still come live from the API.
+ * A homepage (from here or GitHub) adds a "Live" link to the card.
  */
 export const featuredRepos: Record<
   string,
-  { description: string; stack: readonly string[] }
+  { description: string; stack: readonly string[]; homepage?: string }
 > = {
-  MergeMind: {
+  dias: {
     description:
-      "A pull-request reviewer that works the way a good team does. A planner agent reads the diff and delegates to security, logic, and style specialists running in parallel, then a synthesiser folds everything into one clean, deduplicated review comment on the PR.",
-    stack: ["TypeScript", "Node.js", "AI Agents", "GitHub API"],
+      "Live map of earthquakes and cyclones (USGS + NASA EONET) with email alerts for your own area. Serverless on AWS (Lambda, DynamoDB, SQS, SNS, CloudFront), built with Terraform.",
+    stack: ["TypeScript", "React", "Leaflet", "AWS", "Serverless", "Terraform"],
+    homepage: "https://d1loxk09fkd1ci.cloudfront.net",
   },
   IncidentOS: {
     description:
@@ -161,9 +163,9 @@ export const featuredRepos: Record<
       "A zero-dependency live-reload CLI for Go that I designed and built myself. It watches your files, debounces the noise, and cleanly restarts your server on every save — all on top of fsnotify, no hot-reload frameworks involved.",
     stack: ["Go", "fsnotify", "CLI"],
   },
-  scoped_psi: {
+  MergeMind: {
     description:
-      "Private contact discovery with context. Extends the FNP'04 Private Set Intersection protocol so identifiers only match when both the ID and its scope align — 'Alice at work' stays distinct from 'Alice in personal', and neither side learns anything else.",
-    stack: ["Python", "Cryptography", "Private Set Intersection"],
+      "A pull-request reviewer that works the way a good team does. A planner agent reads the diff and delegates to security, logic, and style specialists running in parallel, then a synthesiser folds everything into one clean, deduplicated review comment on the PR.",
+    stack: ["TypeScript", "Node.js", "AI Agents", "GitHub API"],
   },
 };
